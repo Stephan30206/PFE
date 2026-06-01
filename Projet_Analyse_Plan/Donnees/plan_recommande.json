@@ -1,0 +1,12 @@
+{
+  "rang": 1,
+  "id_plan": "P040",
+  "nom_plan": "Villa Standard 150m² - 3Ch",
+  "surface": 150,
+  "chambres": 3,
+  "etages": 1,
+  "type": "Villa standard",
+  "taux_correspondance": 99.9,
+  "chemin_image": "plans\\images\\P040.png",
+  "chemin_pdf": "plans\\pdf\\P040.pdf"
+}

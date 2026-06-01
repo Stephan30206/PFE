@@ -1,0 +1,40 @@
+{
+  "surface_totale": 38.4,
+  "nombre_chambres": 3,
+  "nombre_salons": 0,
+  "nombre_cuisines": 0,
+  "nombre_sdb": 1,
+  "nombre_wc": 0,
+  "nombre_garages": 0,
+  "detail_pieces": {
+    "sdb": {
+      "nombre": 1,
+      "surface": 2.7,
+      "surfaces_individuelles": [
+        2.7
+      ]
+    },
+    "couloir": {
+      "nombre": 2,
+      "surface": 4.7,
+      "surfaces_individuelles": [
+        2.8,
+        1.9
+      ]
+    },
+    "chambre": {
+      "nombre": 3,
+      "surface": 24.0,
+      "surfaces_individuelles": [
+        8.0,
+        8.0,
+        8.0
+      ]
+    }
+  },
+  "metadonnees": {
+    "unite": "mètres carrés",
+    "precision": "estimée",
+    "source": "analyse IA BTP Madagascar"
+  }
+}

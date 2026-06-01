@@ -1,0 +1,24 @@
+# Virtual environments
+venv/
+.venv/
+*/venv/
+*/.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modèles IA
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Logs
+*.log

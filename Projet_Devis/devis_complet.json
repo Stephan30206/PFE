@@ -1,0 +1,197 @@
+{
+  "date_devis": "2026-05-31 05:19",
+  "surface_m2": 38.4,
+  "region": "Antaninarenina",
+  "periode_prix": "06/2026",
+  "lignes": [
+    {
+      "materiau": "Ciment CEM I",
+      "categorie": "Gros œuvre",
+      "quantite": 268.8,
+      "unite": "sac 50kg",
+      "prix_unitaire_ar": 61517,
+      "total_ar": 16535822,
+      "source_prix": "IA_2"
+    },
+    {
+      "materiau": "Gravier 15/25",
+      "categorie": "Gros œuvre",
+      "quantite": 3.07,
+      "unite": "m³",
+      "prix_unitaire_ar": 255504,
+      "total_ar": 784398,
+      "source_prix": "IA_2"
+    },
+    {
+      "materiau": "Sable rivière",
+      "categorie": "Gros œuvre",
+      "quantite": 2.3,
+      "unite": "m³",
+      "prix_unitaire_ar": 110372,
+      "total_ar": 253856,
+      "source_prix": "IA_2"
+    },
+    {
+      "materiau": "Parpaing creux",
+      "categorie": "Gros œuvre",
+      "quantite": 480.0,
+      "unite": "unité",
+      "prix_unitaire_ar": 959,
+      "total_ar": 460103,
+      "source_prix": "IA_2"
+    },
+    {
+      "materiau": "Fer à béton 10mm",
+      "categorie": "Gros œuvre",
+      "quantite": 107.52,
+      "unite": "kg",
+      "prix_unitaire_ar": 2782,
+      "total_ar": 299073,
+      "source_prix": "IA_2"
+    },
+    {
+      "materiau": "Fer à béton 8mm",
+      "categorie": "Gros œuvre",
+      "quantite": 46.08,
+      "unite": "kg",
+      "prix_unitaire_ar": 2426,
+      "total_ar": 111774,
+      "source_prix": "IA_2"
+    },
+    {
+      "materiau": "Tôle ondulée 6m",
+      "categorie": "Charpente",
+      "quantite": 7.3,
+      "unite": "feuille",
+      "prix_unitaire_ar": 230000,
+      "total_ar": 1679000,
+      "source_prix": "ref_2025"
+    },
+    {
+      "materiau": "Bois de charpente",
+      "categorie": "Charpente",
+      "quantite": 0.46,
+      "unite": "m³",
+      "prix_unitaire_ar": 900000,
+      "total_ar": 414000,
+      "source_prix": "ref_2025"
+    },
+    {
+      "materiau": "Carrelage standard",
+      "categorie": "Revêtement",
+      "quantite": 42.24,
+      "unite": "m²",
+      "prix_unitaire_ar": 42000,
+      "total_ar": 1774080,
+      "source_prix": "ref_2025"
+    },
+    {
+      "materiau": "Colle carrelage",
+      "categorie": "Revêtement",
+      "quantite": 134.4,
+      "unite": "kg",
+      "prix_unitaire_ar": 26000,
+      "total_ar": 3494400,
+      "source_prix": "ref_2025"
+    },
+    {
+      "materiau": "Enduit de façade",
+      "categorie": "Finitions",
+      "quantite": 23.04,
+      "unite": "kg",
+      "prix_unitaire_ar": 34000,
+      "total_ar": 783360,
+      "source_prix": "ref_2025"
+    },
+    {
+      "materiau": "Peinture intérieure",
+      "categorie": "Finitions",
+      "quantite": 9.6,
+      "unite": "litre",
+      "prix_unitaire_ar": 83000,
+      "total_ar": 796800,
+      "source_prix": "ref_2025"
+    },
+    {
+      "materiau": "Peinture extérieure",
+      "categorie": "Finitions",
+      "quantite": 5.76,
+      "unite": "litre",
+      "prix_unitaire_ar": 105000,
+      "total_ar": 604800,
+      "source_prix": "ref_2025"
+    },
+    {
+      "materiau": "Plâtre en sac",
+      "categorie": "Finitions",
+      "quantite": 15.36,
+      "unite": "kg",
+      "prix_unitaire_ar": 31000,
+      "total_ar": 476160,
+      "source_prix": "ref_2025"
+    },
+    {
+      "materiau": "Câble électrique",
+      "categorie": "Électricité",
+      "quantite": 30.72,
+      "unite": "mètre",
+      "prix_unitaire_ar": 11000,
+      "total_ar": 337920,
+      "source_prix": "ref_2025"
+    },
+    {
+      "materiau": "PVC Ø110 (6m)",
+      "categorie": "Plomberie",
+      "quantite": 1.92,
+      "unite": "tube",
+      "prix_unitaire_ar": 90000,
+      "total_ar": 172800,
+      "source_prix": "ref_2025"
+    },
+    {
+      "materiau": "Porte en bois",
+      "categorie": "Menuiserie",
+      "quantite": 4.0,
+      "unite": "unité",
+      "prix_unitaire_ar": 680000,
+      "total_ar": 2720000,
+      "source_prix": "ref_2025"
+    },
+    {
+      "materiau": "Fenêtre aluminium",
+      "categorie": "Menuiserie",
+      "quantite": 4.5,
+      "unite": "unité",
+      "prix_unitaire_ar": 1550000,
+      "total_ar": 6975000,
+      "source_prix": "ref_2025"
+    },
+    {
+      "materiau": "Robinet standard",
+      "categorie": "Plomberie",
+      "quantite": 2.0,
+      "unite": "unité",
+      "prix_unitaire_ar": 68000,
+      "total_ar": 136000,
+      "source_prix": "ref_2025"
+    },
+    {
+      "materiau": "Carrelage premium",
+      "categorie": "Revêtement",
+      "quantite": 1.1,
+      "unite": "m²",
+      "prix_unitaire_ar": 120000,
+      "total_ar": 132000,
+      "source_prix": "ref_2025"
+    }
+  ],
+  "sous_total_materiaux_ar": 38941347,
+  "main_oeuvre_ar": 5841202,
+  "imprevus_ar": 3894135,
+  "cout_devis_ar": 48676683,
+  "cout_ia1_ar": 138085600,
+  "ecart_ia1_vs_devis_ar": 89408917,
+  "ecart_ia1_vs_devis_pct": 64.7,
+  "cout_par_m2_devis_ar": 1267622,
+  "cout_par_m2_ia1_ar": 3595979
+}
